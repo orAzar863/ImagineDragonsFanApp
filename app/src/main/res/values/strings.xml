@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">ImagineDragonsFanApp</string>
+
+    <string name="open_menu">Open</string>
+    <string name="close_menu">Close</string>
+
+    <string name="title_activity_trivia">Trivia</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+
+    <string name="expandable1">In 2013, along with the family of Tyler Robinson,
+        Imagine Dragons started a charity called the Tyler Robinson Foundation,
+        helping young people battling cancer.</string>
+    <string name="expandable2">Imagine Dragons partnered with Do the Write Thing: National Campaign to Stop Violence for a fundraising event.</string>
+    <string name="expandable3">Imagine Dragons performed for \"Playing It Forward\" (S1 E2) to raise $100,000 for school music programs.</string>
+    <string name="expandable4">Imagine Dragons performed as part of Amnesty International\'s \"Bringing Human Rights Home\" concert in Brooklyn in 2014.</string>
+    <string name="expandable5">In 2015, They released \"I Was Me\" for the One4 project which goes to the UN Refugee Agency to support fleeing refugees,
+        particularly in the Middle East.</string>
+    <string name="expandable6">Imagine Dragons released a cover track for \"I Love You All The Time\" to benefit the victims of the terrorist attacks in Paris.</string>
+    <string name="expandable7">In 2017, the band helped organize the annual LoveLoud Festival which aims to raise awareness about LGBTQ youth and benefit LGBTQ organizations.</string>
+    <string name="expandable8">In 2018, collaborated with composer Hans Zimmer,  Dan Reynolds released a single titled \"Skipping Stones\".
+The song was released to correspond with a documentary film that discusses the topic of the intersection between the LGBT community and the Church of Jesus Christ of Latter-day Saints
+and all the incomes from the song benefit  LGBTQ charities.</string>
+    <string name="expandable9">Ben McKee, the bassist, has given out $1,000 a day to a variety of charities and nonprofits affected by the COVID-19 pandemic in 2021.
+With the Tyler Robinson Foundation, he says he saw how they were suffering as a result of a lack of income and “needed to do something”,therefore
+he donated $1,000 per day for 365 days to organizations hurt economically by the pandemic.
+He used his biggest platform, as a member of the band on Twitter to conduct his charity.</string>
+    <string name="expandable10">Dan Raynolds, lead singer, has said that his family values the importance of charity and selflessness and that as a teen, he worked with nonprofit organisation Opportunity Village.
+In November 2021, he visited a red vending machine in LA, but the items he bought, weren\'t for himself.
+Sponsored by the Church of Jesus Christ of Latter-day Saints, the machine allows individuals to purchase items ranging from $3 to $300.
+But instead of dispensing the selections, the contribution is logged for nonprofit beneficiaries who will help those in need in various aspects.
+“This is for our kids. This is to show them what life is about,” he said during a Wednesday kickoff event for the Giving Machine.
+“It’s to teach them a quick lesson that it’s not about TikTok.
+It’s not about likes on Instagram. Your self-love, your self-worth, your joy in life will come from giving to others.”</string>
+    <string name="appwidget_text">EXAMPLE</string>
+    <string name="add_widget">Add widget</string>
+    <string name="app_widget_description">This is an app widget description</string>
+    <string name="quote_format">%1$s\n~%2$s</string>
+
+</resources>

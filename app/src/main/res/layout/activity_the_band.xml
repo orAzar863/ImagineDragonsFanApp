@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@drawable/backtheband">
+
+
+
+    <ScrollView
+        android:id="@+id/svTheBand"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:layout_editor_absoluteX="-184dp"
+        tools:layout_editor_absoluteY="362dp">
+
+        <!--container for all Linear-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="vertical">
+            <Button
+                android:id="@+id/btnArrowTheBand"
+                android:layout_width="80dp"
+                android:layout_height="42dp"
+                android:background="@drawable/ic_baseline_arrow_back_24"
+                android:tint="@android:color/black" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="The Band"
+                android:textColor="#000000"
+                android:textSize="25dp"
+                android:textStyle="bold"
+                android:layout_gravity="center" />
+
+            <!--Buttons Linear-->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/btnScroll1"
+                    android:tag="1"
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:text="Early Years"
+                    android:textSize="10dp"
+                    android:layout_marginLeft="5dp"
+                    android:backgroundTint="#B4414E98"/>
+                <Button
+                    android:id="@+id/btnScroll2"
+                    android:tag="2"
+                    android:layout_width="90dp"
+                    android:layout_height="wrap_content"
+                    android:text="Progress"
+                    android:textSize="10dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginLeft="10dp"
+                    android:backgroundTint="#B4414E98"/>
+                <Button
+                    android:id="@+id/btnScroll3"
+                    android:tag="3"
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:text="Style"
+                    android:textSize="10dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginLeft="10dp"
+                    android:backgroundTint="#B4414E98"/>
+                <Button
+                    android:id="@+id/btnScroll4"
+                    android:tag="4"
+                    android:layout_width="74dp"
+                    android:layout_height="wrap_content"
+                    android:text="Social Media"
+                    android:textSize="10dp"
+                    android:layout_marginLeft="10dp"
+                    android:backgroundTint="#B4414E98"/>
+            </LinearLayout>
+            <!--first Paragraph-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="20dp"
+                android:layout_marginRight="3dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Early Years"
+                    android:textColor="#000000"
+                    android:textSize="23dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingLeft="5dp"
+                    android:text="In 2008, lead singer Dan Reynolds met drummer Andrew Tolman at Brigham Young University, where they were both students. "
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingLeft="5dp"
+                    android:text="They both recruited Andrew Beck, Dave Lemke, and Aurora Florence to play guitar, bass, and piano respectively for their band. "
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingLeft="5dp"
+                    android:text="Their name is an anagram for a phrase only known to members of the group, which Reynolds stated each member approved of."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingLeft="5dp"
+                    android:text="Unfortunately, Beck and Florence left the band later that year, therefore, In 2009, Tolman recruited long-time high school friend Wayne Sermon to play guitar. Tolman later recruited his wife, Brittany, to sing back-up and play keys."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <ImageView
+                    android:id="@+id/bandImage1"
+                    android:layout_width="400dp"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="5dp"
+
+                    android:src="@drawable/band_activity_image1"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:paddingLeft="5dp"
+                    android:text="The band began to play shows together again. Lemke left the band later on, leading Sermon to recruit Ben McKee as their bassist."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingLeft="5dp"
+                    android:text="They gained popularity in their hometown of Provo, Utah, before the members moved to Las Vegas, the hometown of Dan Reynolds, where the band recorded and released their first three mini-albums."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingLeft="5dp"
+                    android:text="The band released a self-titled EP &quot;Imagine Dragons&quot; and &quot;Hell and Silence&quot;, both recorded at Battle Born Studios, Las Vegas."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingLeft="5dp"
+                    android:text="Eventually, the Tolmans left the group, so Daniel Platzman and keyboardist Theresa Flaminio were recruited."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:paddingLeft="5dp"
+                    android:text="They signed a record deal with Interscope Records 6 months after releasing their third EP &quot;It's Time&quot; which was released in 2011 and began working with Grammy Award-winning producer Alex da Kid."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <ImageView
+                    android:id="@+id/bandImage2"
+                    android:layout_width="400dp"
+                    android:layout_height="80dp"
+                    android:layout_marginTop="5dp"
+                    android:src="@drawable/band_activity_image2" />
+            </LinearLayout>
+            <!--second Paragraph-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="3dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Progress"
+                    android:textColor="#000000"
+                    android:textSize="23dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="2012 - 2014"
+                    android:textColor="#000000"
+                    android:textSize="18dp"
+                    android:fontFamily="cursive"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="The band worked closely with da Kid and created more EP's."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="Shortly after, the single &quot;It's Time&quot; was released and peaked at number 15 on the Billboard Hot 100."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="Their first album &quot;Night Visions&quot; released in 2012 and peaked at number 2 on the Billboard 200 chart as 83,000 copies were sold."
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    android:layout_marginTop="10dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="The album's 2nd single &quot;Radioactive&quot; reached number 1 on the Billboard Rock Songs and Billboard Alternative Songs as more than 14 million singles were sold, entering the top 3 most selling songs digitally ever."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingLeft="5dp"
+                    android:text="By the end of 2013, it had already sold over 3 million copies, nominated to the grammy award and was the most streamed song on Spotify. "
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="&quot;Demons&quot; reached number 1 on the Billboard Pop Songs, &quot;On Top Of The World&quot; reached number 79 on the Billboard Hot 100."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="In 2013, Imagine Dragons returned to Europe and North America with the Night Visions Tour"
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    android:layout_marginTop="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="In 2014, The band won the Billboard Music Awards, Top Hot 100 Artist and Top Rock Artist."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <ImageView
+                    android:id="@+id/bandImage3"
+                    android:layout_width="400dp"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="5dp"
+                    android:src="@drawable/band_activity_image3"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:fontFamily="cursive"
+                    android:text="2014 - 2016"
+                    android:textColor="#000000"
+                    android:textSize="18dp"
+                    android:layout_marginTop="15dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="By the time that they entered the studio to work on the 2nd album, they had amassed 50 demos to work from."
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Prior to the album's release, they released numerous singles for other projects for example &quot;Warriors&quot; was released for 2014 League of Legends World Championship."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="On December 16, the band announced their second album &quot;Smoke + Mirrors&quot;, along with lead single &quot;I Bet My Life&quot;,its 2nd single &quot;Gold&quot; and 3rd single &quot;Shots&quot;."
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    android:layout_marginTop="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The album debuted atop the Billboard 200, making it the band's first number one album."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="As a result, the band began a world tour on June 3rd in Portland, Oregon."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="In addition to a cover of &quot;I Love You All The Time&quot; they have released in support of the victims of November 2015 Paris attacks, during the tour, they released 2 non-album singles: &quot;Roots&quot; and &quot;I Was Me&quot;."
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    android:layout_marginTop="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The tour ended in 2016, in Amsterdam."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+                <ImageView
+                    android:id="@+id/bandImage4"
+                    android:layout_width="400dp"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="5dp"
+                    android:src="@drawable/band_activity_image4"/>
+            </LinearLayout>
+            <!--third Paragraph-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="3dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:fontFamily="cursive"
+                    android:text="2016 - 2020"
+                    android:textColor="#000000"
+                    android:textSize="18dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text=" Imagine Dragons began recording their third studio album. The band teased the upcoming album by posting cryptic messages on their Twitter account for the next couple months."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:text="&quot;Believer&quot; was used as part of a Super Bowl ad for the Nintendo Switch."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="Two month later, the band released &quot;Thunder&quot; as the second single and after two additional months, they announced a new track &quot;Whatever It Takes&quot;, as well their third album Evolve."
+                    android:textSize="12dp"
+                    android:textColor="#000000"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="An album supporting tour was also announced and was held across 33 countries from September 2017 through September 2018."
+                    android:textSize="12dp"
+                    android:textColor="#000000"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="Evolve was released on June 2017, worldwide, reaching the top five in most countries but was met with mixed critical reception."
+                    android:textSize="12dp"
+                    android:textColor="#000000"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="The single &quot;Thunder&quot; received nominations at the 60th Annual Grammy Awards and &quot;Whatever It Takes&quot; was released as an official single off the album a few months later."
+                    android:textSize="12dp"
+                    android:textColor="#000000"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="The band concluded the Evolve tour in Tampa, Florida on August 10."
+                    android:textSize="12dp"
+                    android:textColor="#000000"/>
+                <ImageView
+                    android:id="@+id/bandImage5"
+                    android:layout_width="400dp"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="5dp"
+                    android:src="@drawable/band_activity_image5"/>
+
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text=" On September 18, 2018, They announced a new single titled &quot;Next to Me&quot; on Twitter."
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    android:layout_marginTop="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="On June 12, 2018, Imagine Dragons announced a new single in collaboration with Kygo titled &quot;Born to Be Yours&quot; on Twitter, which was released on June, 2018."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="Exactly one month later, Imagine Dragons announced a new single titled &quot;Natural&quot; on Twitter and it was released 5 days after."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="The single &quot;Zero&quot;, was used in the end credits of the Walt Disney Animation Studios film Ralph Breaks the Internet."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+                <ImageView
+                    android:id="@+id/bandImage6"
+                    android:layout_width="400dp"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="5dp"
+                    android:src="@drawable/band_activity_image6"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:textColor="#000000"
+                    android:text="On October 3, 2018, Imagine Dragons announced their fourth studio album, Origins.    "
+                    android:textSize="12dp"
+                    android:layout_marginTop="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:textColor="#000000"
+                    android:text="&quot;Natural&quot; and &quot;Zero&quot; serve as the lead singles of the album."
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:textColor="#000000"
+                    android:text="On October 2018, Imagine Dragons released the third single of the album, &quot;Machine&quot;, and the fourth single, &quot;Bad Liar&quot;."
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:textColor="#000000"
+                    android:text="As the fifth single, they released a new version &quot;Birds&quot; featuring Italian singer Elisa."
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:textColor="#000000"
+                    android:text="The band has described this album as a sister album to their previous work Evolve."
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:textColor="#000000"
+                    android:text="The album reached the top ten in multiple countries."
+                    android:textSize="12dp" />
+                <ImageView
+                    android:id="@+id/bandImage7"
+                    android:layout_width="400dp"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="5dp"
+                    android:src="@drawable/band_activity_image7"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text=" They released the song &quot;Levitate&quot;, recorded for the film Passengers, on December 2016"
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    android:layout_marginTop="10dp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="On January 7, 2019, Imagine Dragons performed the halftime show for the 2019 College Football Championship game."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="The band performed &quot;Natural&quot;, &quot;Bad Liar&quot;, &quot;Thunder&quot;, and a special version of &quot;Believer&quot; with rapper Lil Wayne."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="In June 2019, Beat Games released a DLC music pack for virtual reality rhythm game called &quot;Imagine Dragons Music Pack&quot;, that includes ten songs by Imagine Dragons."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="In December 2019, Reynolds announced that he was taking a break from producing and writing music to focus on fatherhood."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+                <ImageView
+                    android:id="@+id/bandImage8"
+                    android:layout_width="400dp"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="5dp"
+                    android:src="@drawable/band_activity_image8"/>
+
+
+            </LinearLayout>
+            <!--fourth Paragraph-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="3dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="2021 – present"
+                    android:textColor="#000000"
+                    android:textSize="18dp"
+                    android:fontFamily="cursive"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="The band began teasing their upcoming album and on June 29, the band announced the single &quot;Wrecked&quot;, along with their fifth studio album Mercury – Act 1 a day later."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="The album was released on September 3 and similarly to their previous work, the album was met with mixed critical reception."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="In October, the band re-released their first three extended plays onto streaming services."
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    android:layout_marginTop="10dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="The band also released the single &quot;Enemy&quot; featuring rapper JID, as part of the soundtrack to the Netflix series Arcane, on October 28."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:paddingLeft="5dp"
+                    android:text="It is the second collaboration between Imagine Dragons and League of Legends, following &quot;Warriors&quot;"
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="Soon after the release of Mercury – Act 1, the band began teasing a follow-up album."
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    android:layout_marginTop="10dp"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="In January 2022, Reynolds stated that the album would be released following the first leg of the Mercury Tour."
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text="The tour began on February 6 in Miami and concluded on September 15 in Los Angeles."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:text=" On March 11, 2022, the band released a single titled &quot;Bones&quot;, which serves as the lead single to their sixth studio album Mercury – Act 2. It was released on July 1, 2022."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The 18-track album was released as part of a compilation album containing both Mercury albums."
+                    android:textColor="#000000"
+                    android:textSize="12dp"
+                    />
+
+                <ImageView
+                    android:id="@+id/bandImage9"
+                    android:layout_width="400dp"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="5dp"
+                    android:src="@drawable/band_activity_image9"/>
+            </LinearLayout>
+            <!--fifth Paragraph-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="20dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="3dp"
+                tools:ignore="ExtraText">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Musical Style And Influences"
+                    android:textColor="#000000"
+                    android:textSize="23dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="The band self-identified as &quot;genreless&quot;, but its' musical style has mainly been described as pop rock, electropop, indie pop, pop,indie rock, arena rock and alternative rock."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Their music was also influenced from synth-pop, dance-pop, trip hop, folk, drum and bass, R and B, hip hop et cetera."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="Dan cites Arcade Fire, Nirvana, Muse, The Beatles,Coldplay, Paul Simon,Linkin Park, Harry Nilsson and U2 as some of the band's artistic influences. "
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="He credits bands like Foster the People and Mumford and Sons for bringing alternative pop music to a new level of commercial success in recent years."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+            </LinearLayout>
+            <!--sixth Paragraph-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                tools:ignore="ExtraText">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Social Media"
+                    android:textColor="#000000"
+                    android:textSize="23dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="In September 2016, the band began recording their third studio album, as it teased the upcoming album by posting cryptic messages on their Twitter acount for the next 4 months."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Eventually, They announced the new single title &quot;Next To Me&quot; on Twitter."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Over the years, they kept anouncing new singles on their Twitter acount for example: &quot;Natural&quot; and &quot;Born To Be Yours&quot;."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Today, you can follow the band in their different social media official accounts and be updated with their latest adventure, single or upcoming tour."
+                    android:textColor="#000000"
+                    android:textSize="12dp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="10dp"
+                android:paddingLeft="5dp"
+                android:text="All the information in updated to 2023"
+                android:textColor="#000000"
+                android:textSize="13dp" />
+            <Button
+                android:id="@+id/btnReturnTheBand"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="20dp"
+                android:text="Return"
+                android:backgroundTint="#B4414E98"
+                android:textSize="15dp"
+                android:layout_marginBottom="10dp"/>
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

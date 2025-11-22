@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:orientation="vertical"
+    android:background="@drawable/backlearnmore"
+    tools:context=".LearnMore">
+    <Button
+        android:id="@+id/btnArrowLearnMore"
+        android:layout_width="80dp"
+        android:layout_height="42dp"
+        android:background="@drawable/ic_baseline_arrow_back_24"
+        android:tint="@android:color/black" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Learn More"
+        android:textSize="40dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Want To Learn More About Imagine Dragons?"
+        android:textSize="19dp"
+        android:layout_marginLeft="9dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Great! Here Are Some Informative Websites And Social Media:"
+        android:textSize="19dp"
+        android:layout_marginLeft="9dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="5dp"/>
+
+            <ListView
+                android:id="@+id/listView1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fans"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="7dp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Band Members"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:layout_marginLeft="7dp"
+        android:layout_marginTop="10dp"/>
+
+
+</LinearLayout>
